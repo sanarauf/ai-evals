@@ -1,23 +1,21 @@
 # Ship-or-Hold Memo · Ascend IQ
 
-Paste the markdown from the Module 6 Lab Guide over this file, or upload the downloaded `ship-hold-memo.md` in its place, then commit.
-
-> **Decision:** _SHIP or HOLD_
+> **Decision:** HOLD
 
 ## The Answer
 
-_Your call and the reason for it, in one sentence._
+We do not recommend shipping Ascend IQ at this time. The product does not pass our quality checks and thresholds for rollout to our customers.
 
 ## The Arguments
 
-### 1. _Main point_
+### 1. Customers would get wrong answers that put trust and liability at risk
 
-_Evidence: the number from your repo that proves it._
+Evidence: The judge, which matched the audit on all 20 rows, failed 11 of 20 Ascend IQ answers. Inaccurate comparison, the top failure, showed up in 9 of 20.
 
-### 2. _Main point_
+### 2. The product fails our own release bar
 
-_Evidence: the number from your repo that proves it._
+Evidence: We have not achieved a 95% pass on hard gate items, 90% pass on soft gate items, and our 2.0s latency threshold.
 
 ## Next Step · Decision Needed
 
-_What you need the CPO to approve, and by when._
+Please approve a hold on Ascend IQ until the team can fix the failures, re-run our quality checks, and then make a go/no-go decision by Jan 15th.
