@@ -10,7 +10,7 @@ We do not recommend shipping Ascend IQ at this time. The product does not pass o
 
 ### 1. Customers would get wrong answers that put trust and liability at risk
 
-Evidence: The judge, which matched the audit on all 20 rows, failed 11 of 20 Ascend IQ answers. Inaccurate comparison, the top failure, showed up in 9 of 20.
+Evidence: The judge, which matched the audit on all 20 rows, failed 11 of 20 Ascend IQ answers. Nine of the 11 failures were hallucinations. The top-priority failure, inaccurate comparison, make inaccurate conclusions: it implied Competitor Z's API limits are stricter than ours, when they are twice as high.
 
 ### 2. The product fails our own release bar
 
