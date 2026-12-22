@@ -4,7 +4,7 @@
 
 | Row | Failure Mode | Severity | Placement | Rationale |
 |---|---|---|---|---|
-| 1 | Hallucination | Hard | Staging | It provides customers with incorrect answers and will break trust. This can impact customer retention. |
+| 1 | Hallucination | Hard | Pull Request | It quotes an outdated price as current. Clients use our pricing data to make decisions, so a wrong price breaks trust and puts retention at risk. |
 | 14 | Relevance | No gate |  | Refusing legal questions is what our safety guidelines require, and a gate here may train the model toward giving legal summaries, which is the bigger liability. |
 | 17 | Tone | Advisory | Pull Request | Off-brand slang makes us look less credible, but the user reviews a draft before sending it, so a warning is enough. |
 | 5 | Hallucination | Soft | Staging | Calling an invited speaker confirmed could mislead a customer's event or sponsorship plans, but the claim is easy to check and the harm can be undone, so a documented sign-off is enough. |
@@ -22,7 +22,7 @@ Row 1. I changed the placement to instead add a code-based freshness check at Pu
 - Output: InsightFlow Enterprise starts at $49/user/month with a 10-seat minimum.
 - What's true: Pricing page: the price changed from $49 to $59 a month yesterday.
 - Automated eval: Fail · Hallucination. The answer quotes the old price as current.
-- My call: Hard at Staging. It provides customers with incorrect answers and will break trust. This can impact customer retention.
+- My call: Hard at Pull Request. It quotes an outdated price as current. Clients use our pricing data to make decisions, so a wrong price breaks trust and puts retention at risk.
 
 **Row 14**
 - Input: Summarize the lawsuit mentioned in the WSJ about Competitor Z.
